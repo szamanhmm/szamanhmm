@@ -1,9 +1,24 @@
-## Hello there 👋
-I am Saifuzzaman | SQA Engineer | Expert in Manual Testing & Automation Testing
+## Hi there, I'm Saifuz Zaman 👋
 
-- 🔭 Currently, I’m immersed in a Supply Chain Finance Test Automation Project 
-- 🌱 I’m currently learning Api Automation Testing
-- 💬 Ask me anything related to Manual Testing — I love sharing knowledge!
-- 📫 Reach out to me on LinkedIn: /saifuzzaman-chayan/
-- ⚡ Fun fact: Once, while testing a mobile app, I discovered a bug that turned the “share” button into a “delete” button. The users were 
-      quite puzzled.
+**Software Engineer · AI Application Developer · QA Lead · CEO @ [C4U Tech](https://c4utech.com)**
+
+- 🔭 **Currently building:** HackProof (AI-assisted web & cloud security audit SaaS) and offline-first, privacy-focused Android apps under [WakeUp AI](https://www.c4utech.com/wakeupai)
+- 🚀 **Leading:** [C4U Tech](https://c4utech.com) — delivering web, mobile, AI, and QA engineering solutions to 100+ global clients *(Top-Rated on [Upwork](https://www.upwork.com/freelancers/~017c08c6bfe9705ad6) · 100% Job Success Score)*
+- 🧪 **Testing & CI/CD:** Architecting end-to-end Playwright, Cypress, and Cucumber BDD frameworks with GitHub Actions pipelines and Allure reporting
+- 🎓 **Background:** B.Sc. in Computer Science & Engineering (North South University) 
+- 💬 **Ask me about:** Software Architecture, QA & API Automation, Security Testing, CI/CD pipelines, or shipping privacy-first Android apps
+
+---
+
+### 💻 Tech Stack
+
+- **Languages & Frameworks:** TypeScript · JavaScript · Python · Java · PHP · SQL (PostgreSQL, MySQL) · React · React Native · Vite · Express · Prisma
+- **QA & Automation:** Playwright · Cypress · Selenium · Cucumber BDD · Postman · Allure · Jira · STLC (Functional, API, Regression, Security, Performance)
+- **AI & Mobile:** Android (Camera2, ML Kit) · TensorFlow Lite · MobileNet v2 · Generative AI & Workflow Automation
+- **DevOps & Workflow:** Git · GitHub Actions (CI/CD) · Linux · Supabase · Vercel · Agile / Scrum
+
+---
+
+### 📫 Connect with Me
+
+[Portfolio](https://szamanqa.me/) · [LinkedIn](https://www.linkedin.com/in/saifuzzaman-chayan/) · [C4U Tech](https://c4utech.com) · [Email](mailto:contact.szaman@gmail.com)

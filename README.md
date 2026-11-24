@@ -22,4 +22,4 @@
 
 ### 📫 Connect with Me
 
-[Portfolio](https://szamanqa.me/) · [LinkedIn](https://www.linkedin.com/in/saifuzzaman-chayan/) · [C4U Tech](https://c4utech.com) · [Email](mailto:contact.szaman@gmail.com)
+[Portfolio](https://szamanqa.me/) · [LinkedIn](https://www.linkedin.com/in/saifuzzaman-chayan/) · [C4U Tech](https://c4utech.com) · [Email](mailto:s.zaman@c4utech.com)

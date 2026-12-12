@@ -2,7 +2,7 @@
 
 **Software Engineer · AI Application Developer · QA Lead · CEO @ [C4U Tech](https://c4utech.com)**
 
-- **Currently building:** VulnDrift (AI-assisted web & cloud security audit SaaS) and privacy-focused Android apps under [WakeUp AI](https://www.c4utech.com/wakeupai)
+- **Currently building:**  [VulnDrift](https://www.vulndrift.com) (AI-assisted web & cloud security audit SaaS) and privacy-focused Android apps under [WakeUp AI](https://www.c4utech.com/wakeupai)
 - **Leading:** **C4U Tech** - delivering web, mobile, AI, and QA engineering solutions to 100+ global clients
                          *(Top-Rated on [Upwork](https://www.upwork.com/freelancers/~017c08c6bfe9705ad6) · 100% Job Success Score)*
 - **Testing & CI/CD:**   Architecting end-to-end Playwright, Cypress, and Cucumber BDD frameworks with GitHub Actions pipelines and Allure reporting
